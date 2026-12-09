@@ -10,7 +10,7 @@ ARG CONCOURSE_SHA256=1ee9dcb1a312a2db3ebb998fbc6655ee72d806d9d6412f2ab137eb1b9b9
 
 # https://github.com/cloudfoundry/bosh-cli/releases
 # renovate: datasource=github-releases depName=cloudfoundry/bosh-cli
-ARG BOSH_CLI_VERSION=7.11.1
+ARG BOSH_CLI_VERSION=7.11.4
 ARG BOSH_CLI_SHA256=91dfeff2b222eadadbd9a17bf074bf5ece36d39c9b4f592a3b4f3c1f57534df2
 
 # https://github.com/cli/cli/releases
