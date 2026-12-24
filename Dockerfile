@@ -1,4 +1,4 @@
-FROM ruby:3.4.11 AS ci_image
+FROM ruby:3.4.13 AS ci_image
 
 # 4d643abab57b15e1c608b43d18e52291b78aaee65b76f877c669979dd09c28cd  fly-8.2.4-linux-amd64.tgz
 # ed4c96660a922f8154121aaac95c7ff20990cc216cbc3823d76c2026de773f2a  fly-8.3.2-linux-amd64.tgz
