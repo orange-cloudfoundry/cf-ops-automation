@@ -453,7 +453,7 @@ describe 'ConcoursePipelineTemplateProcessing (ie: concourse-pipeline.yml.erb)' 
                       type: registry-image
                       source:
                         repository: ((docker-registry-url))elpaasoci/git-ssh
-                        tag: bb0e4241da5694d15dd972157bbc7d9491052679
+                        tag: d069d2eaf4585fdf08607a4b2b59f7f1231c1160
                     outputs:
                       - name: success-tag
                     run:
@@ -476,7 +476,7 @@ describe 'ConcoursePipelineTemplateProcessing (ie: concourse-pipeline.yml.erb)' 
                         type: registry-image
                         source:
                           repository: ((docker-registry-url))elpaasoci/git-ssh
-                          tag: bb0e4241da5694d15dd972157bbc7d9491052679
+                          tag: d069d2eaf4585fdf08607a4b2b59f7f1231c1160
                       outputs:
                         - name: success-tag
                       run:
